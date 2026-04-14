@@ -1,0 +1,119 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+
+body{background:#f5f7fa;}
+
+header{
+background:#0f172a;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+nav a{color:white;margin:10px;text-decoration:none;}
+
+.hero{
+height:90vh;
+background:url('../img/web.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+.buscador{text-align:center;margin:20px;}
+.buscador input{width:220px;padding:8px;border-radius:20px;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+position:relative;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img{width:100%;height:150px;object-fit:cover;}
+
+.fav{
+position:absolute;
+top:10px;
+right:10px;
+cursor:pointer;
+}
+
+.card-body{padding:10px;}
+
+footer{
+background:#0f172a;
+color:white;
+padding:20px;
+}
+
+.footer-contenido{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+form{
+max-width:400px;
+margin:40px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+display:flex;
+flex-direction:column;
+}
+
+form input,form textarea{
+margin:10px 0;
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+}
+
+/* MEJORA VISUAL DE TARJETAS */
+.card {
+  min-height: 220px;
+}
+
+/* MENSAJE FAVORITOS */
+.grid p {
+  font-size: 18px;
+  color: gray;
+}
+
+/* QUE SIEMPRE SE VEAN COMO CUADROS */
+.grid {
+  min-height: 300px;
+}
+
+/* TARJETAS MÁS PRO */
+.card {
+  min-height: 230px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* FAVORITO CORAZÓN */
+.fav {
+  font-size: 20px;
+}

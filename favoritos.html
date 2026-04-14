@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Favoritos</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+<h1>Favoritos</h1>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+</header>
+
+<div class="grid" id="contenedor-favoritos"></div>
+
+<footer>
+<div class="footer-contenido">
+<div>
+<h3>Quiénes somos</h3>
+<p>Servicios profesionales de calidad.</p>
+</div>
+<div>
+<h3>Redes</h3>
+<p>Facebook</p>
+<p>Instagram</p>
+<p>WhatsApp</p>
+</div>
+<div>
+<h3>Contacto</h3>
+<p>correo@empresa.com</p>
+</div>
+</div>
+</footer>
+
+<script>
+const contenedor = document.getElementById("contenedor-favoritos");
+let fav = JSON.parse(localStorage.getItem("favoritos")) || [];
+
+/* SI NO HAY → MUESTRA COMIDA */
+if(fav.length === 0){
+  contenedor.innerHTML = `
+  <div class="card">
+    <img src="img/comida.jpg">
+    <div class="card-body">
+      <h3>Comida Saludable</h3>
+      <p>Planes alimenticios balanceados</p>
+    </div>
+  </div>`;
+} else {
+  fav.forEach(id => {
+    let servicio = {
+      1: ["Entrenamiento Personal","Rutinas fitness","img/entrenador.jpg"],
+      2: ["Comida Saludable","Planes alimenticios","img/comida.jpg"],
+      3: ["Tienda Deportiva","Ropa fitness","img/ropa.jpg"]
+    };
+
+    let s = servicio[id];
+
+    contenedor.innerHTML += `
+    <div class="card">
+      <img src="${s[2]}">
+      <div class="card-body">
+        <h3>${s[0]}</h3>
+        <p>${s[1]}</p>
+      </div>
+    </div>`;
+  });
+}
+</script>
+
+</body>
+</html>

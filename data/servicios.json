@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Entrenamiento Personal",
+    "descripcion": "Rutinas fitness personalizadas",
+    "categoria": "entrenamiento",
+    "imagen": "img/entrenador.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Comida Saludable",
+    "descripcion": "Planes alimenticios balanceados",
+    "categoria": "comida",
+    "imagen": "img/comida.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Tienda Deportiva",
+    "descripcion": "Ropa y accesorios fitness",
+    "categoria": "ropa",
+    "imagen": "img/ropa.jpg"
+  }
+]
